@@ -180,3 +180,11 @@ Copyright (C) 2013 kodcloud.com
 
 # 版权声明
 kodexplorer 使用 GPL v3 协议.
+
+---
+
+## Author
+
+**Sunmughan Swamy** — Founder and CEO, [Codeair Software Solutions](https://codeair.tech)
+
+GitHub: https://github.com/sunmughan
